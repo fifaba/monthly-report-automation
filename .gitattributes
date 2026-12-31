@@ -1,0 +1,8 @@
+# 統一換行符，避免 Windows 上 clone 後 .bat / .sh 失效
+* text=auto
+*.bat text eol=crlf
+*.sh  text eol=lf
+*.py  text eol=lf
+*.md  text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
