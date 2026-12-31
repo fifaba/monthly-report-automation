@@ -1,0 +1,6 @@
+pandas>=2.0
+openpyxl>=3.1
+python-docx>=1.0
+
+# 選用：只有需要直接讀 .xls 老格式時才要（建議先用 Excel 另存為 .xlsx）
+# xlrd>=2.0

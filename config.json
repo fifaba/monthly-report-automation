@@ -1,0 +1,40 @@
+{
+  "company": "示例貿易有限公司",
+  "report_title": "月度經營報表",
+  "input_dir": "data/raw",
+  "output_dir": "output",
+  "input_ext": [".xlsx", ".xls", ".csv"],
+  "header_scan_rows": 8,
+
+  "month": "auto",
+
+  "column_aliases": {
+    "date": ["日期", "营业日期", "交易日期", "单据日期", "销售日期", "date", "trade_date"],
+    "store": ["门店", "店铺", "门店名称", "分店", "店铺名称", "store", "shop"],
+    "amount": ["金额", "实收金额", "营收", "销售额", "应收金额", "amount", "total", "sales"],
+    "order_id": ["单号", "订单号", "订单编号", "单据编号", "小票号", "order_id", "bill_no"],
+    "category": ["品类", "类别", "类目", "商品类别", "category", "product_type"],
+    "qty": ["数量", "件数", "销量", "qty", "quantity"],
+    "status": ["状态", "订单状态", "交易状态", "status"]
+  },
+
+  "refund_keywords": ["退款", "退货", "退单", "取消", "refund", "cancel", "void"],
+
+  "exclude_rows": {
+    "store": ["合计", "总计", "小计", "总部汇总", "total", "sum"],
+    "category": ["合计", "总计", "小计", "total"]
+  },
+
+  "outlier": {
+    "amount_max": 200000,
+    "amount_min": -100000,
+    "qty_max": 500
+  },
+
+  "targets": {
+    "monthly_revenue": 1800000,
+    "refund_rate": 0.03
+  },
+
+  "keep_raw_copy": true
+}

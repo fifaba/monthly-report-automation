@@ -1,0 +1,19 @@
+# 輸出與日誌：每次執行都會重新生成，不進版本庫
+output/
+
+# 演示數據：由 tools/make_demo_data.py 生成，不進版本庫（避免二進位檔膨脹）
+data/raw/*.xlsx
+data/raw/*.xls
+data/raw/*.csv
+!data/raw/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 系統與 Office 臨時文件
+.DS_Store
+Thumbs.db
+~$*
