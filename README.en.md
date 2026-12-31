@@ -1,6 +1,6 @@
 # Monthly Ops Report Automation
 
-[中文](README.md) | **English**
+**Language**: [中文](README.zh.md) ｜ **English** (this file)　·　[Bilingual landing page](README.md)
 
 Turns a multi-store monthly close from **1.5–2 working days of manual copy-paste** into a **one-click, ~10-second report**, with an automatic data-quality exception list and a one-page management summary.
 
@@ -139,9 +139,9 @@ Nothing else needs to change. If stores are named 「XX分店」 instead of 「�
 
 | Chinese | English |
 |---|---|
-| [docs/交付說明.md](docs/交付說明.md) | [docs/delivery-note.en.md](docs/delivery-note.en.md) |
-| [docs/異常處理SOP.md](docs/異常處理SOP.md) | [docs/data-quality-sop.en.md](docs/data-quality-sop.en.md) |
-| [docs/作品集案例卡.md](docs/作品集案例卡.md) | [docs/portfolio-case-card.en.md](docs/portfolio-case-card.en.md) |
+| [docs/delivery-note.zh.md](docs/delivery-note.zh.md) | [docs/delivery-note.en.md](docs/delivery-note.en.md) |
+| [docs/data-quality-sop.zh.md](docs/data-quality-sop.zh.md) | [docs/data-quality-sop.en.md](docs/data-quality-sop.en.md) |
+| [docs/portfolio-case-card.zh.md](docs/portfolio-case-card.zh.md) | [docs/portfolio-case-card.en.md](docs/portfolio-case-card.en.md) |
 
 ---
 

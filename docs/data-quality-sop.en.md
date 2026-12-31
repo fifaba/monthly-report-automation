@@ -1,6 +1,8 @@
 # Data Quality SOP (for data-entry and finance staff)
 
-> English edition of [異常處理SOP.md](異常處理SOP.md).
+> **Language**: [中文](data-quality-sop.zh.md) ｜ **English** (this file)
+
+> English edition of [data-quality-sop.zh.md](data-quality-sop.zh.md).
 
 At the end of a run the tool outputs an 異常清單 (exception list) sheet, and separately an `異常清單_*.csv`.
 **Always work top-down: high → medium → low.**

@@ -1,6 +1,8 @@
 # Portfolio Case Card — Monthly Ops Report Automation
 
-> English edition of [作品集案例卡.md](作品集案例卡.md).
+> **Language**: [中文](portfolio-case-card.zh.md) ｜ **English** (this file)
+
+> English edition of [portfolio-case-card.zh.md](portfolio-case-card.zh.md).
 
 ---
 

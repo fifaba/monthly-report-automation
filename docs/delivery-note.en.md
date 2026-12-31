@@ -1,6 +1,8 @@
 # Monthly Operations Report Automation — Delivery Note
 
-> English edition of [交付說明.md](交付說明.md). In case of any discrepancy, the Chinese version prevails.
+> **Language**: [中文](delivery-note.zh.md) ｜ **English** (this file)
+
+> English edition of [delivery-note.zh.md](delivery-note.zh.md). In case of any discrepancy, the Chinese version prevails.
 
 **Supplier**: __________ ("Supplier")
 **Client**: __________ ("Client")
